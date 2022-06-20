@@ -32,7 +32,7 @@ Having an existing RAP application? Learn how to migrate it to run on mobile dev
 
 ## Tabris Components
 
-### _Now that you know the basics, it's time to learn more about the components of a Tabris app.
+### _Now that you know the basics, it's time to learn more about the components of a Tabris app._
 
 ### [Tabris UI](https://eclipsesource.com/products/tabris/eclipse-rap-documentation/tabris-ui/)
 
