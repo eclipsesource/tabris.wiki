@@ -1,4 +1,4 @@
-# The Best Java-Toolkit for Cross-Platform Development of Native Mobile Apps
+## The Best Java-Toolkit for Cross-Platform Development of Native Mobile Apps
 
 _The proven Tabris for Eclipse RAP is a Java framework written by Java developers for Java developers to build mobile apps._
 
