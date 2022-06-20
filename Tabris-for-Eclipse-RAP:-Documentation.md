@@ -10,7 +10,7 @@
 
 ### _Start rocket-fast with our introductional documentation._
 
-### [Creating a New Application](https://eclipsesource.com/products/tabris/eclipse-rap-documentation/tabris-for-eclipse-rap-creating-a-new-application/)
+### [Creating a New Application](https://github.com/eclipsesource/tabris/wiki/Creating-a-new-Application)
 
 Your Tabris adventure begins here - consume Tabris as an Eclipse Platform, create an app and deploy it to a server.
 
